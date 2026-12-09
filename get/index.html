@@ -5,10 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>古着相場チェッカーをダウンロード</title>
   <meta name="robots" content="noindex">
+  <meta name="description" content="写真を撮るだけで、古着のフリマ相場がわかるアプリ。iPhone・Android 対応。">
+  <!-- SNS のリンクカード用 (シェア本文の URL がこのページ)。画像・URL は絶対 URL が必要 -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://fujimitsu.github.io/furugi-site/get/">
+  <meta property="og:title" content="古着相場チェッカー">
+  <meta property="og:description" content="写真を撮るだけで、古着のフリマ相場がわかるアプリ。iPhone・Android 対応。">
+  <meta property="og:image" content="https://fujimitsu.github.io/furugi-site/assets/ogp.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <script>
-    // QR コード用: 端末の OS を見て各ストアへ移動する。PC などはこのページのボタンを表示する。
+    // QR コード・シェア本文用: 端末の OS を見て各ストアへ移動する。PC などはこのページのボタンを表示する。
+    // ストアの国・言語は開いた人に合わせる:
+    //   - App Store はブラウザの言語が日本語なら jp、それ以外は us のストア。
+    //     (国コードなしの URL は Web では常に米国ストアになる。App Store アプリで開けば
+    //      Apple アカウントの国のストアに切り替わるが、SNS のアプリ内ブラウザでは Web のまま表示されることがある)
+    //   - Google Play は hl を付けない (端末の言語で表示される)
     (function () {
-      var IOS_URL = "https://apps.apple.com/jp/app/id6837215973";
+      var lang = (navigator.languages && navigator.languages[0]) || navigator.language || "";
+      var IOS_URL = /^ja\b/i.test(lang)
+        ? "https://apps.apple.com/jp/app/id6837215973"
+        : "https://apps.apple.com/us/app/id6837215973";
       var ANDROID_URL = "https://play.google.com/store/apps/details?id=com.billionmoney.furugichecker";
       var ua = navigator.userAgent || "";
       // iPadOS 13 以降は Mac と同じ UA を名乗るので、タッチ対応かどうかで見分ける
@@ -25,14 +41,35 @@
   <main>
     <div class="hero">
       <img class="icon" src="../assets/icon.png" alt="" width="112" height="112">
-      <h1>古着相場チェッカー</h1>
-      <p class="lead">お使いのスマホのストアを選んでください。</p>
+      <h1 data-en="Vintage Price Checker">古着相場チェッカー</h1>
+      <p class="lead" data-en="Choose the store for your phone.">お使いのスマホのストアを選んでください。</p>
       <div class="stores">
-        <a class="store-btn" href="https://apps.apple.com/jp/app/id6837215973">App Store（iPhone）</a>
-        <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.billionmoney.furugichecker">Google Play（Android）</a>
+        <a class="store-btn" href="https://apps.apple.com/jp/app/id6837215973" data-en="App Store (iPhone)" data-en-href="https://apps.apple.com/us/app/id6837215973">App Store（iPhone）</a>
+        <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.billionmoney.furugichecker&amp;hl=ja" data-en="Google Play (Android)" data-en-href="https://play.google.com/store/apps/details?id=com.billionmoney.furugichecker&amp;hl=en">Google Play（Android）</a>
       </div>
-      <p class="note"><a href="../">アプリの紹介ページへ</a></p>
+      <!-- 紹介ページは日本語のみなので、英語表示では出さない -->
+      <p class="note" data-ja-only><a href="../">アプリの紹介ページへ</a></p>
     </div>
   </main>
+  <script>
+    // PC などで表示したとき: ブラウザの言語が日本語以外なら英語にする。
+    // PC のブラウザでは国コードなしの App Store URL が常に米国ストアになるため、
+    // ボタンのリンクは言語で国 (jp / us)・表示言語 (hl) を指定する
+    (function () {
+      var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+      if (/^ja\b/i.test(langs[0] || "")) return;
+      document.documentElement.lang = "en";
+      document.title = "Download Vintage Price Checker";
+      document.querySelectorAll("[data-en]").forEach(function (el) {
+        el.textContent = el.getAttribute("data-en");
+      });
+      document.querySelectorAll("[data-en-href]").forEach(function (el) {
+        el.href = el.getAttribute("data-en-href");
+      });
+      document.querySelectorAll("[data-ja-only]").forEach(function (el) {
+        el.remove();
+      });
+    })();
+  </script>
 </body>
 </html>
