@@ -11,6 +11,7 @@
 }
 
 @media (prefers-color-scheme: dark) {
+  .shots img { border-color: var(--border) !important; }
   :root {
     --text: #f5f0de;
     --text-sub: #aeb7cf;
@@ -60,7 +61,10 @@ section h2 { font-size: 1.2rem; text-align: center; margin: 0 0 20px; }
 .features span { font-size: 0.9rem; color: var(--text-sub); }
 
 .shots { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
-.shots img { width: 200px; flex: none; border-radius: 12px; border: 1px solid var(--border); scroll-snap-align: center; }
+.shots figure { width: 220px; flex: none; margin: 0; scroll-snap-align: center; }
+.shots img { display: block; width: 100%; border-radius: 16px; border: 3px solid var(--navy); }
+.shots figcaption { margin-top: 10px; font-size: 0.85rem; line-height: 1.5; text-align: center; color: var(--text-sub); }
+.shots strong { display: block; font-size: 0.95rem; color: var(--text); }
 
 footer { max-width: 720px; margin: 0 auto; padding: 24px 20px 40px; text-align: center; font-size: 0.85rem; color: var(--text-sub); }
 footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; margin-bottom: 8px; }
@@ -166,7 +170,7 @@ footer p { margin: 12px 0; overflow-wrap: anywhere; }
   .wide .features { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
   .wide .features li { padding: 22px 20px; }
   .wide .shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; overflow: visible; }
-  .wide .shots img { width: 100%; }
+  .wide .shots figure { width: auto; }
   .wide .faq { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); column-gap: 40px; }
   .wide .faq h3, .wide .faq p { margin: 0; padding: 20px 4px; border-top: 1px solid var(--border); }
   .wide .cta .stores { flex-direction: row; justify-content: center; }
