@@ -1,7 +1,7 @@
 """App Store の評価を取得し、紹介ページの表示と JSON-LD (aggregateRating) を同じ値に書き換える。
 
 .github/workflows/update-rating.yml が1日1回実行する。値が変わらなければファイルも変わらない。
-ページの「時点」の日付は、値が最後に変わった日 (日本時間)。
+ページの「時点」の年月は、値が最後に変わった月 (日本時間)。
 取得や書き換えに失敗したら、どのファイルも変更せずにエラーで終わる。
 
 使い方: python3 scripts/update-rating.py
@@ -19,12 +19,12 @@ TODAY = datetime.now(timezone(timedelta(hours=9)))
 
 
 def text_ja(value, count):
-    return f"App Store の評価 {value}（{count:,}件・{TODAY.year}年{TODAY.month}月{TODAY.day}日時点）"
+    return f"App Store {value}（{count:,}件・{TODAY.year}年{TODAY.month}月時点）"
 
 
 def text_en(value, count):
     unit = "rating" if count == 1 else "ratings"
-    return f"{value} on the US App Store ({count:,} {unit}, as of {TODAY:%B} {TODAY.day}, {TODAY.year})"
+    return f"US App Store {value} ({count:,} {unit}, {TODAY:%b} {TODAY.year})"
 
 
 # (ファイル, App Store の国, 表示の文)
