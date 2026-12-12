@@ -15,6 +15,7 @@
 - ストアの評価 (星) は、GitHub Actions (`.github/workflows/update-rating.yml`) が1日1回 App Store から取得し、`index.html` と `en/index.html` の表示と JSON-LD を書き換えてコミットする。手で直さない。リポジトリに60日間動きがないと定期実行が止まるので、その場合は Actions の画面から再開する
 - `.nojekyll`: GitHub Pages の Jekyll 変換を止めて、ファイルをそのまま配信させる
 - 紹介ページ・解説ページの Google Play リンクには `referrer=utm_...` を付けている (Play Console で流入元を見分けるため。`utm_campaign` は `top_ja` / `top_en` / `guide_ja`)
+- `assets/style.css` を変えたら、各ページの `style.css?v=` の値も変える (ブラウザに残った古い CSS で表示が崩れるのを防ぐため)
 - `assets/shop-*.webp` は戸畑無人古着店の写真
 - 画像 (`assets/`) はアプリのリポジトリ (`furugi-checker/assets/`) から縮小して作成
 
