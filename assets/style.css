@@ -115,3 +115,21 @@ footer p { margin: 12px 0; overflow-wrap: anywhere; }
 .article td { text-align: right; white-space: nowrap; }
 .article tr.total > * { font-weight: 700; }
 .article p.note { margin-top: 12px; }
+
+/* 紹介ページのヒーロー: 小さい画面でもボタンと相場の金額が最初に見えるようにする (get/ には影響しない) */
+.lang + main { padding-top: 12px; }
+.lang + main.article { padding-top: 28px; }
+.lang + main .hero .icon { width: 72px; height: 72px; border-radius: 16px; }
+.lang + main .hero h1 { margin-top: 8px; line-height: 1.4; }
+.lang + main .hero .lead { margin-bottom: 16px; }
+.lang + main .hero .note { margin: 10px 0 14px; }
+.h1-sub { display: block; font-size: 1rem; letter-spacing: 0.02em; }
+.stores.pair { flex-direction: row; justify-content: center; }
+.stores.pair .store-btn { flex: 1 1 0; max-width: 260px; padding: 8px 10px; font-size: 0.92rem; line-height: 1.35; text-align: center; text-wrap: balance; }
+
+/* 写真 */
+.photos { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 16px; }
+.photos img { display: block; width: 100%; height: auto; border-radius: 10px; }
+.photos figure { margin: 0; }
+.photos figcaption { margin-top: 4px; font-size: 0.85rem; color: var(--text-sub); text-align: center; }
+.photos.tags { max-width: 480px; }
