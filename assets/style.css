@@ -174,3 +174,9 @@ footer p { margin: 12px 0; overflow-wrap: anywhere; }
 
 /* 機能カードのアイコン (看板と同じ紺の線画) */
 .card-icon { display: block; width: 34px; height: 34px; margin-bottom: 10px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 899px) {
+  /* スマホでは見出しの横に置く (見出しが2行でも1行目の高さにそろえる) */
+  .cards article { display: grid; grid-template-columns: 26px minmax(0, 1fr); column-gap: 10px; align-content: start; }
+  .card-icon { width: 26px; height: 26px; margin: -1px 0 0; }
+  .cards p { grid-column: 1 / -1; }
+}
