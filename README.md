@@ -25,5 +25,8 @@
 - 紹介ページの英語版: https://fujimitsu.github.io/furugi-site/en/
 - QR コード: https://fujimitsu.github.io/furugi-site/get/?ref=poster
 - アプリの共有本文: https://fujimitsu.github.io/furugi-site/get/?ref=share
-- アクセス計測: GoatCounter (https://furugi-checker.goatcounter.com)。`get/` のみ。流入元は `?ref=` の値が参照元に出る
+- アクセス計測: GoatCounter (https://furugi-checker.goatcounter.com)。`/`・`/en/`・`/guide/`・`/get/`
+  - 流入元は URL に `?ref=掲載先の名前` (半角英数字・`-`・`_`、32文字まで) を付けると参照元に出る。例: `https://fujimitsu.github.io/furugi-site/?ref=blog-a`
+  - ストアのボタンのクリックは `store-appstore-top-ja-hero` のような名前のイベントで出る (ストア・ページ・位置)
+  - 自分のアクセスを除くには、そのブラウザで `https://fujimitsu.github.io/furugi-site/#toggle-goatcounter` を一度開く (もう一度開くと戻る)
 - AdMob の `app-ads.txt` はドメイン直下に必要なので、別リポジトリ `fujimitsu.github.io` に置いている

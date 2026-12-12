@@ -71,8 +71,8 @@
       <h1><span class="h1-sub">Vintage clothing prices from a photo</span> Vintage Price Checker</h1>
       <p class="lead">Snap the garment and its tags. AI identifies the brand and estimates what it resells for.</p>
       <div class="stores pair">
-        <a class="store-btn" href="https://apps.apple.com/us/app/id6837215973">Download on the App Store</a>
-        <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.billionmoney.furugichecker&amp;hl=en&amp;referrer=utm_source%3Dfurugi-site%26utm_medium%3Dweb%26utm_campaign%3Dtop_en">Get it on Google Play</a>
+        <a class="store-btn" data-goatcounter-click="store-appstore-top-en-hero" data-goatcounter-title="App Store (top-en, hero)" href="https://apps.apple.com/us/app/id6837215973">Download on the App Store</a>
+        <a class="store-btn" data-goatcounter-click="store-googleplay-top-en-hero" data-goatcounter-title="Google Play (top-en, hero)" href="https://play.google.com/store/apps/details?id=com.billionmoney.furugichecker&amp;hl=en&amp;referrer=utm_source%3Dfurugi-site%26utm_medium%3Dweb%26utm_campaign%3Dtop_en">Get it on Google Play</a>
       </div>
       <p class="note">No sign-up. Your first 10 appraisals are free.</p>
       <img class="hero-shot" src="../assets/hero-en.webp" alt="Sample appraisal: US average price $65, low $45, high $90" width="360" height="403" fetchpriority="high">
@@ -183,8 +183,8 @@
     <section class="cta">
       <h2>Try it on something in your closet</h2>
       <div class="stores">
-        <a class="store-btn" href="https://apps.apple.com/us/app/id6837215973">Download on the App Store</a>
-        <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.billionmoney.furugichecker&amp;hl=en&amp;referrer=utm_source%3Dfurugi-site%26utm_medium%3Dweb%26utm_campaign%3Dtop_en">Get it on Google Play</a>
+        <a class="store-btn" data-goatcounter-click="store-appstore-top-en-bottom" data-goatcounter-title="App Store (top-en, bottom)" href="https://apps.apple.com/us/app/id6837215973">Download on the App Store</a>
+        <a class="store-btn" data-goatcounter-click="store-googleplay-top-en-bottom" data-goatcounter-title="Google Play (top-en, bottom)" href="https://play.google.com/store/apps/details?id=com.billionmoney.furugichecker&amp;hl=en&amp;referrer=utm_source%3Dfurugi-site%26utm_medium%3Dweb%26utm_campaign%3Dtop_en">Get it on Google Play</a>
       </div>
     </section>
   </main>
@@ -196,7 +196,17 @@
       <a href="https://gravel-allosaurus-dae.notion.site/Support-42cb7c9864b080668a0cead7d8a9234a">Support</a>
     </nav>
     <p>Operated by Vintage Price Checker Operations Office (古着相場チェッカー運営事務局), which also runs a secondhand clothing store in Kitakyushu, Japan<br>Contact: <a href="mailto:tobata.furugi@gmail.com">tobata.furugi@gmail.com</a></p>
+    <p>This site uses <a href="https://www.goatcounter.com/">GoatCounter</a> for analytics, without cookies.</p>
     <small>&copy; Vintage Price Checker</small>
   </footer>
+  <!-- アクセス計測 (GoatCounter)。流入元は URL の ?ref= で区別する (get/ と同じ)。ストアのボタンのクリックにも同じ値を付ける -->
+  <script>
+    (function () {
+      var ref = (location.search.match(/[?&]ref=([\w-]{1,32})(?:&|$)/) || [])[1];
+      window.goatcounter = { referrer: function (r) { return ref || r; } };
+      if (ref) document.querySelectorAll("[data-goatcounter-click]").forEach(function (el) { el.dataset.goatcounterReferrer = ref; });
+    })();
+  </script>
+  <script data-goatcounter="https://furugi-checker.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

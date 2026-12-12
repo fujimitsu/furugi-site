@@ -122,8 +122,8 @@
     <section class="cta">
       <h2>手元の1着で、相場を調べてみる</h2>
       <div class="stores">
-        <a class="store-btn" href="https://apps.apple.com/jp/app/id6837215973">App Store でダウンロード</a>
-        <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.billionmoney.furugichecker&amp;referrer=utm_source%3Dfurugi-site%26utm_medium%3Dweb%26utm_campaign%3Dguide_ja">Google Play で手に入れる</a>
+        <a class="store-btn" data-goatcounter-click="store-appstore-guide-ja-bottom" data-goatcounter-title="App Store (guide-ja, bottom)" href="https://apps.apple.com/jp/app/id6837215973">App Store でダウンロード</a>
+        <a class="store-btn" data-goatcounter-click="store-googleplay-guide-ja-bottom" data-goatcounter-title="Google Play (guide-ja, bottom)" href="https://play.google.com/store/apps/details?id=com.billionmoney.furugichecker&amp;referrer=utm_source%3Dfurugi-site%26utm_medium%3Dweb%26utm_campaign%3Dguide_ja">Google Play で手に入れる</a>
       </div>
       <p class="note center">会員登録なし・はじめの10回は無料</p>
     </section>
@@ -137,7 +137,17 @@
       <a href="https://gravel-allosaurus-dae.notion.site/41eb7c9864b08003b14eeac451917d43">サポート</a>
     </nav>
     <p>運営者：古着相場チェッカー運営事務局（北九州で古着屋「戸畑無人古着店」を運営しています）<br>お問い合わせ：<a href="mailto:tobata.furugi@gmail.com">tobata.furugi@gmail.com</a></p>
+    <p>アクセス解析に <a href="https://www.goatcounter.com/">GoatCounter</a> を使用しています（Cookieは使いません）</p>
     <small>&copy; 古着相場チェッカー</small>
   </footer>
+  <!-- アクセス計測 (GoatCounter)。流入元は URL の ?ref= で区別する (get/ と同じ)。ストアのボタンのクリックにも同じ値を付ける -->
+  <script>
+    (function () {
+      var ref = (location.search.match(/[?&]ref=([\w-]{1,32})(?:&|$)/) || [])[1];
+      window.goatcounter = { referrer: function (r) { return ref || r; } };
+      if (ref) document.querySelectorAll("[data-goatcounter-click]").forEach(function (el) { el.dataset.goatcounterReferrer = ref; });
+    })();
+  </script>
+  <script data-goatcounter="https://furugi-checker.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
