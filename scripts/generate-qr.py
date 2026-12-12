@@ -14,7 +14,7 @@ import qrcode
 import qrcode.image.svg
 from PIL import Image, ImageDraw
 
-URL = "https://fujimitsu.github.io/furugi-site/get/"
+URL = "https://fujimitsu.github.io/furugi-site/get/?ref=poster"  # ref: アクセス計測で流入元を区別する
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "qr"
 SIZE = 2000  # PNG の一辺 (px)。A4 に 5cm で印刷しても 1000dpi 相当

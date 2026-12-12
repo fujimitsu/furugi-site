@@ -19,25 +19,30 @@
     //   - App Store はブラウザの言語が日本語なら jp、それ以外は us のストア。
     //     (国コードなしの URL は Web では常に米国ストアになる。App Store アプリで開けば
     //      Apple アカウントの国のストアに切り替わるが、SNS のアプリ内ブラウザでは Web のまま表示されることがある)
-    //   - Google Play は hl を付けない (端末の言語で表示される)
+    //   - Google Play は、日本語以外なら hl=en を付けて英語で表示する (日本語は端末の言語のまま)
     (function () {
       var lang = (navigator.languages && navigator.languages[0]) || navigator.language || "";
-      var IOS_URL = /^ja\b/i.test(lang)
+      var isJa = /^ja\b/i.test(lang);
+      var IOS_URL = isJa
         ? "https://apps.apple.com/jp/app/id6837215973"
         : "https://apps.apple.com/us/app/id6837215973";
-      var ANDROID_URL = "https://play.google.com/store/apps/details?id=com.billionmoney.furugichecker";
+      var ANDROID_URL = "https://play.google.com/store/apps/details?id=com.billionmoney.furugichecker" + (isJa ? "" : "&hl=en");
       var ua = navigator.userAgent || "";
       // iPadOS 13 以降は Mac と同じ UA を名乗るので、タッチ対応かどうかで見分ける
       var isIOS = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
       var isAndroid = /Android/i.test(ua);
       // アクセス計測 (GoatCounter)。スマホはすぐストアへ移動するため、通常の count.js (async) では
       // 送信が間に合わない。移動の前に sendBeacon で送る (ページを離れても送信される)。
-      // ローカルで開いたときは数えない
+      // ローカルで開いたときは数えない。
+      // 流入元は URL の ?ref= で区別する (share: アプリの共有、poster: ポスターの QR コード)。
+      // QR コードやアプリ内ブラウザからはブラウザの参照元が空になりやすいため、ref があればそれを参照元として送る。
+      // ref がなければブラウザの参照元 (空なら GoatCounter では直接アクセス扱い)
       if (location.hostname === "fujimitsu.github.io") {
+        var ref = (location.search.match(/[?&]ref=([\w-]{1,32})(?:&|$)/) || [])[1];
         var count = "https://furugi-checker.goatcounter.com/count" +
           "?p=" + encodeURIComponent(location.pathname) +
           "&t=" + encodeURIComponent(document.title) +
-          "&r=" + encodeURIComponent(document.referrer) +
+          "&r=" + encodeURIComponent(ref || document.referrer) +
           "&s=" + encodeURIComponent(screen.width + "," + screen.height + "," + (window.devicePixelRatio || 1)) +
           "&rnd=" + Math.random().toString(36).slice(2);
         try {
@@ -61,8 +66,7 @@
         <a class="store-btn" href="https://apps.apple.com/jp/app/id6837215973" data-en="App Store (iPhone)" data-en-href="https://apps.apple.com/us/app/id6837215973">App Store（iPhone）</a>
         <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.billionmoney.furugichecker&amp;hl=ja" data-en="Google Play (Android)" data-en-href="https://play.google.com/store/apps/details?id=com.billionmoney.furugichecker&amp;hl=en">Google Play（Android）</a>
       </div>
-      <!-- 紹介ページは日本語のみなので、英語表示では出さない -->
-      <p class="note" data-ja-only><a href="../">アプリの紹介ページへ</a></p>
+      <p class="note"><a href="../" data-en="About the app" data-en-href="../en/">アプリの紹介ページへ</a></p>
     </div>
   </main>
   <script>
@@ -79,9 +83,6 @@
       });
       document.querySelectorAll("[data-en-href]").forEach(function (el) {
         el.href = el.getAttribute("data-en-href");
-      });
-      document.querySelectorAll("[data-ja-only]").forEach(function (el) {
-        el.remove();
       });
     })();
   </script>

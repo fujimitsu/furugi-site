@@ -54,7 +54,7 @@ main { max-width: 720px; margin: 0 auto; padding: 48px 20px 32px; }
 section { margin-top: 56px; }
 section h2 { font-size: 1.2rem; text-align: center; margin: 0 0 20px; }
 
-.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; padding: 0; margin: 0; list-style: none; }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 12px; padding: 0; margin: 0; list-style: none; }
 .features li { background: var(--bg-elem); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
 .features strong { display: block; margin-bottom: 4px; }
 .features span { font-size: 0.9rem; color: var(--text-sub); }
@@ -65,3 +65,53 @@ section h2 { font-size: 1.2rem; text-align: center; margin: 0 0 20px; }
 footer { max-width: 720px; margin: 0 auto; padding: 24px 20px 40px; text-align: center; font-size: 0.85rem; color: var(--text-sub); }
 footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; margin-bottom: 8px; }
 footer a { color: inherit; }
+
+/* 言語切替 */
+.lang { max-width: 720px; margin: 0 auto; padding: 12px 20px 0; font-size: 0.85rem; }
+.lang nav { display: flex; justify-content: flex-end; gap: 4px 16px; }
+.lang a, .lang span { padding: 6px 0; }
+.lang a { color: var(--text-sub); }
+.lang span { font-weight: 700; }
+.lang + main { padding-top: 28px; }
+
+.note.center { text-align: center; }
+
+.worries { max-width: 30em; margin: 0 auto; padding: 0; list-style: none; }
+.worries li { padding: 12px 4px; border-bottom: 1px solid var(--border); }
+.worries li:first-child { border-top: 1px solid var(--border); }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 12px; }
+.cards article { background: var(--bg-elem); border: 1px solid var(--border); border-radius: 12px; padding: 18px 16px; }
+.cards h3 { margin: 0 0 6px; font-size: 1rem; line-height: 1.5; }
+.cards p { margin: 0; font-size: 0.92rem; color: var(--text-sub); }
+
+.faq h3 { margin: 24px 0 4px; font-size: 1rem; }
+.faq h3:first-child { margin-top: 0; }
+.faq p { margin: 0; color: var(--text-sub); }
+
+.shots img { height: auto; }
+footer p { margin: 12px 0; overflow-wrap: anywhere; }
+
+/* ヒーローの鑑定結果・評価・開発の背景 */
+.hero-shot { display: block; width: 100%; max-width: 360px; height: auto; margin: 0 auto 24px; border-radius: 16px; border: 1px solid var(--border); }
+.rating { margin: 4px 0 0; font-size: 0.85rem; color: var(--text-sub); }
+.rating span { color: var(--text); letter-spacing: 0.1em; }
+.story { margin-top: 36px; padding: 20px 18px; text-align: left; background: var(--bg-elem); border: 1px solid var(--border); border-radius: 12px; }
+.story h2 { margin: 0 0 8px; font-size: 1.1rem; line-height: 1.5; }
+.story p { margin: 0; font-size: 0.95rem; color: var(--text-sub); }
+.more { margin: 20px 0 0; text-align: center; }
+.more a, .article a:not(.store-btn) { color: inherit; }
+
+/* 解説ページ */
+.article h1 { margin: 0 0 12px; font-size: 1.6rem; line-height: 1.4; }
+.article section { margin-top: 44px; }
+.article section h2 { text-align: left; margin-bottom: 10px; }
+.article .cta h2 { text-align: center; }
+.article h3 { margin: 20px 0 4px; font-size: 1rem; }
+.article p { margin: 0 0 12px; }
+.article li { margin-bottom: 6px; }
+.article table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.article th, .article td { padding: 10px 6px; border-bottom: 1px solid var(--border); text-align: left; font-weight: 400; }
+.article td { text-align: right; white-space: nowrap; }
+.article tr.total > * { font-weight: 700; }
+.article p.note { margin-top: 12px; }

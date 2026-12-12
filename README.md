@@ -5,15 +5,22 @@
 | パス | 用途 |
 | --- | --- |
 | `/` (`index.html`) | アプリ紹介ページ。App Store の「マーケティング URL」と Google Play の「ウェブサイト」に登録する |
+| `/en/` (`en/index.html`) | 紹介ページの英語版。日本語版を直したら、こちらと `sitemap.xml` の `lastmod` も直す |
+| `/guide/` (`guide/index.html`) | 解説ページ「古着の相場の調べ方」(日本語のみ) |
+| `/sitemap.xml` | 検索エンジン用。`robots.txt` はドメイン直下でないと効かないため、別リポジトリ `fujimitsu.github.io` に置いている |
 | `/get/` (`get/index.html`) | QR コード用。iOS → App Store、Android → Google Play に自動で移動。PC では両方のボタンを表示 |
 
 - `qr/`: ポスター用の QR コード (`/get/` を指す)。`python3 scripts/generate-qr.py` で再生成 (`python3 -m pip install --user "qrcode[pil]"` が必要)
   - `qr-get.svg`: 印刷用 (ベクター)。`qr-get.png`: 2000px。`qr-get-icon.png`: 中央にアプリアイコン入り
+- ストアの評価 (星) は `index.html` と `en/index.html` に手書き。更新するときは、ページ内の表示と JSON-LD の `aggregateRating` を同じ値にする
 - `.nojekyll`: GitHub Pages の Jekyll 変換を止めて、ファイルをそのまま配信させる
 - 画像 (`assets/`) はアプリのリポジトリ (`furugi-checker/assets/`) から縮小して作成
 
 ## URL
 
 - 紹介ページ (マーケティング URL / Google Play のウェブサイト): https://fujimitsu.github.io/furugi-site/
-- QR コード: https://fujimitsu.github.io/furugi-site/get/
+- 紹介ページの英語版: https://fujimitsu.github.io/furugi-site/en/
+- QR コード: https://fujimitsu.github.io/furugi-site/get/?ref=poster
+- アプリの共有本文: https://fujimitsu.github.io/furugi-site/get/?ref=share
+- アクセス計測: GoatCounter (https://furugi-checker.goatcounter.com)。`get/` のみ。流入元は `?ref=` の値が参照元に出る
 - AdMob の `app-ads.txt` はドメイン直下に必要なので、別リポジトリ `fujimitsu.github.io` に置いている

@@ -3,13 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>古着相場チェッカー | 写真を撮るだけでフリマ相場がわかるアプリ</title>
-  <meta name="description" content="古着の写真とタグを撮るだけで、AIがブランドを見分けてメルカリ・ラクマ・ヤフオクなどのフリマ相場を推定。出品価格・販売時期・利益計算・出品文の作成までできるアプリです。">
+  <title>古着相場チェッカー | 写真で古着の相場がわかるアプリ・仕入れの利益計算も</title>
+  <meta name="description" content="古着の相場を写真で調べるアプリ。全体とタグを撮るだけで、AIがブランド・年代・フリマ相場を推定します。古着の仕入れ判断に使える利益計算、出品文の自動作成、売上の記録まで。会員登録なし、はじめの10回は無料。">
+  <link rel="canonical" href="https://fujimitsu.github.io/furugi-site/">
+  <link rel="alternate" hreflang="ja" href="https://fujimitsu.github.io/furugi-site/">
+  <link rel="alternate" hreflang="en" href="https://fujimitsu.github.io/furugi-site/en/">
+  <link rel="alternate" hreflang="x-default" href="https://fujimitsu.github.io/furugi-site/en/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="古着相場チェッカー">
-  <meta property="og:description" content="写真を撮るだけで、古着のフリマ相場がわかるアプリ。">
+  <meta property="og:site_name" content="古着相場チェッカー">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://fujimitsu.github.io/furugi-site/">
+  <meta property="og:title" content="古着相場チェッカー | 写真で古着の相場がわかるアプリ">
+  <meta property="og:description" content="写真を撮るだけで、古着のフリマ相場をAIが推定。仕入れの利益計算と出品文の作成もできるアプリです。">
   <!-- OGP 画像は絶対 URL が必要 -->
   <meta property="og:image" content="https://fujimitsu.github.io/furugi-site/assets/ogp.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="586">
+  <meta property="og:image:alt" content="古着相場チェッカー。AIが古着のフリマ相場を鑑定するアプリ">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#FCFAED" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0B1630" media="(prefers-color-scheme: dark)">
@@ -17,48 +28,160 @@
   <link rel="icon" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/style.css">
+  <!-- aggregateRating は App Store (日本) の実数 (2026-12-12 時点)。更新するときはページ内の表示と必ず同じ値にする -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "古着相場チェッカー",
+    "alternateName": "Vintage Price Checker",
+    "description": "古着の写真とタグから、AIがブランド・年代・フリマ相場を推定するアプリ。利益計算、出品文の作成、売上の記録もできます。",
+    "url": "https://fujimitsu.github.io/furugi-site/",
+    "image": "https://fujimitsu.github.io/furugi-site/assets/icon.png",
+    "screenshot": "https://fujimitsu.github.io/furugi-site/assets/screen-ja-1.webp",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "iOS, Android",
+    "inLanguage": ["ja", "en"],
+    "installUrl": [
+      "https://apps.apple.com/jp/app/id6837215973",
+      "https://play.google.com/store/apps/details?id=com.billionmoney.furugichecker"
+    ],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "JPY",
+      "description": "ダウンロード無料。はじめの10回は無料で鑑定できます。アプリ内課金あり。"
+    },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "ratingCount": 2, "bestRating": "5" },
+    "publisher": { "@type": "Organization", "name": "古着相場チェッカー運営事務局" }
+  }
+  </script>
 </head>
 <body>
+  <header class="lang">
+    <nav aria-label="言語">
+      <span aria-current="page">日本語</span>
+      <a href="en/" lang="en" hreflang="en">English</a>
+    </nav>
+  </header>
+
   <main>
     <div class="hero">
-      <img class="icon" src="assets/icon.png" alt="" width="112" height="112">
+      <img class="icon" src="assets/icon.webp" alt="古着相場チェッカーのアプリアイコン" width="112" height="112">
       <h1>古着相場チェッカー</h1>
-      <p class="lead">古着の写真とタグを撮るだけ。AIがブランドを見分けて、メルカリ・ラクマ・ヤフオクなどのフリマ相場を推定します。</p>
+      <p class="lead">古着の写真とタグを撮るだけ。AIがブランドを見分けて、フリマ相場を推定します。</p>
+      <img class="hero-shot" src="assets/hero-ja.webp" alt="鑑定結果の例。フリマ平均相場 7,500円、最低 5,000円、最高 9,500円" width="360" height="368" fetchpriority="high">
       <div class="stores">
         <a class="store-btn" href="https://apps.apple.com/jp/app/id6837215973">App Store でダウンロード</a>
         <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.billionmoney.furugichecker">Google Play で手に入れる</a>
       </div>
       <p class="note">会員登録なし・はじめの10回は無料</p>
+      <p class="rating"><span aria-hidden="true">★★★★★</span> App Store の評価 5.0（2件・2026年12月12日時点）</p>
+      <div class="story">
+        <h2>無人古着屋の店主が、自分の店のために作りました</h2>
+        <p>北九州で「戸畑無人古着店」を運営しています。毎日の仕入れと値付けで「このタグは何年代？」「フリマだといくらで売れている？」と1着ずつ調べる作業に、いつも時間を取られていました。その調べものを撮影だけで終わらせたくて、自分の店で使う道具として作ったのがこのアプリです。</p>
+      </div>
     </div>
 
     <section>
-      <h2>できること</h2>
-      <ul class="features">
-        <li><strong>AI相場鑑定</strong><span>全体写真とタグから、最低・平均・最高の相場を推定</span></li>
-        <li><strong>相場の根拠</strong><span>参考にした類似商品のリンクを表示</span></li>
-        <li><strong>販売戦略・売り時</strong><span>即売り〜高値の出品価格と、売れやすい季節</span></li>
-        <li><strong>利益計算</strong><span>仕入れ値と配送方法から手取り・利益を計算</span></li>
-        <li><strong>出品テキスト作成</strong><span>タイトルと説明文をワンタップでコピー</span></li>
-        <li><strong>鑑定履歴</strong><span>写真付きで端末に保存。メモも残せる</span></li>
+      <h2>こんな悩みに</h2>
+      <ul class="worries">
+        <li>古着の仕入れで、いくらまで出していいか迷う</li>
+        <li>フリマに出品したいけれど、相場がわからない</li>
+        <li>タグを見ても、年代やブランドの見分けがつかない</li>
+        <li>タイトルや説明文を書くのに時間がかかる</li>
       </ul>
     </section>
 
     <section>
+      <h2>古着の相場調べから出品、売上の記録まで</h2>
+      <div class="cards">
+        <article>
+          <h3>写真でAI鑑定。古着のブランド・年代・相場を推定</h3>
+          <p>服の全体とタグを撮ると、AIがブランド・年代・素材などを読み取り、フリマ相場の最低・平均・最高を推定します。タグがない服は、全体の写真だけでも鑑定できます。</p>
+        </article>
+        <article>
+          <h3>古着の仕入れに使える利益計算</h3>
+          <p>仕入れ値と配送方法を入れると、販売手数料と送料を引いた手取りと利益の目安がわかります。海外（米国）の相場も調べれば、国内と海外の手取りを比べられます。</p>
+        </article>
+        <article>
+          <h3>フリマの出品文を自動作成</h3>
+          <p>鑑定結果からタイトルと説明文を自動で作成し、ワンタップでコピーできます。海外（米国）の相場で鑑定すると、海外フリマ向けの英語タイトルと説明文も作れます。</p>
+        </article>
+        <article>
+          <h3>売れた価格で答え合わせ。売上・利益も集計</h3>
+          <p>売れた価格を記録すると、鑑定の予想と実売の差、実際の利益、売れるまでの日数がわかります。今月の売上と利益は自動で集計。過去の月は、期間を選んでCSVに書き出せます。</p>
+        </article>
+        <article>
+          <h3>撮っておいて、あとで鑑定</h3>
+          <p>電波の弱い店内や、まとめて仕入れるときは、写真だけ撮って一時保存。手が空いたときに1着ずつ鑑定できます。一時保存では鑑定の回数は減りません。</p>
+        </article>
+        <article>
+          <h3>値下げの目安を通知でお知らせ</h3>
+          <p>「出品中」にした服が2週間・1か月たっても売れていないとき、値下げの目安の価格を通知します。通知は設定からいつでもオフにできます。</p>
+        </article>
+      </div>
+      <p class="note center">※ 相場・年代・ブランドはAIによる推定の目安です。実際の売却価格を保証するものではなく、真贋の鑑定でもありません。</p>
+      <p class="more"><a href="guide/">古着の相場の調べ方をくわしく見る</a></p>
+    </section>
+
+    <section>
       <h2>画面イメージ</h2>
-      <div class="shots">
-        <img src="assets/screen-01.jpg" alt="アプリの画面1" width="200" height="356" loading="lazy">
-        <img src="assets/screen-02.jpg" alt="アプリの画面2" width="200" height="356" loading="lazy">
-        <img src="assets/screen-03.jpg" alt="アプリの画面3" width="200" height="356" loading="lazy">
+      <div class="shots" tabindex="0" role="group" aria-label="アプリの画面（横にスクロールできます）">
+        <img src="assets/screen-ja-1.webp" alt="鑑定結果の画面。フリマ平均相場と、最低・最高の価格を表示" width="200" height="435" loading="lazy">
+        <img src="assets/screen-ja-2.webp" alt="利益計算の画面。仕入れ値から手取りと利益を計算" width="200" height="435" loading="lazy">
+        <img src="assets/screen-ja-3.webp" alt="出品用テキストの画面。タイトルと説明文をコピーできる" width="200" height="435" loading="lazy">
+        <img src="assets/screen-ja-4.webp" alt="撮影内容の確認画面。全体、ブランドタグ、品質表示タグの写真" width="200" height="435" loading="lazy">
+      </div>
+    </section>
+
+    <section>
+      <h2>料金</h2>
+      <ul class="features">
+        <li><strong>はじめの10回は無料</strong><span>ダウンロードも無料。1台につき1回、10回分が付きます</span></li>
+        <li><strong>広告を見て追加</strong><span>回数がなくなったら、短い広告を見ると1回分を追加（1日の上限あり）</span></li>
+        <li><strong>月額プラン</strong><span>毎月決まった回数を鑑定できます。仕入れが多い方に</span></li>
+        <li><strong>回数チャージ</strong><span>必要な分だけの買い切り。有効期限はありません</span></li>
+      </ul>
+      <p class="note center">価格は App Store・Google Play の表示をご確認ください。</p>
+    </section>
+
+    <section>
+      <h2>よくある質問</h2>
+      <div class="faq">
+        <h3>会員登録は必要ですか？</h3>
+        <p>必要ありません。メールアドレスなどの登録なしで、ダウンロードしてすぐに使えます。</p>
+        <h3>撮った写真はサーバーに保存されますか？</h3>
+        <p>運営者のサーバーには保存されません。写真は鑑定のためだけにAIサービス（Google Gemini API）へ送信します。履歴の写真や仕入れ値、メモは、お使いの端末の中に保存されます。なお、鑑定精度の向上のため、ブランド名や予測価格などの文字データを、利用者と結び付けない形で保存します。この保存は設定からオフにできます。</p>
+        <h3>対応機種は？</h3>
+        <p>iPhone（iOS）と Android のスマートフォンに対応しています。対応するOSのバージョンは、各ストアのページでご確認ください。</p>
+        <h3>無料でどこまで使えますか？</h3>
+        <p>はじめの10回は、相場の鑑定から利益計算、出品文の作成まで無料で使えます。回数がなくなった後も、広告を見ると1回分ずつ追加できます（1日の上限あり）。鑑定済みの履歴の確認や売上の記録では、回数は減りません。</p>
+        <h3>相場はどのくらい正確ですか？</h3>
+        <p>フリマなどの情報をもとにAIが推定した目安で、実際の売却価格を保証するものではありません。商品の状態や出品の時期によって、売れる価格は変わります。タグや、背中のプリント、ダメージの写真を追加すると、判定の手がかりが増えます。</p>
+        <h3>鑑定に失敗した場合も、回数は減りますか？</h3>
+        <p>減りません。回数を消費するのは、鑑定に成功したときだけです。</p>
+      </div>
+      <p class="more"><a href="https://gravel-allosaurus-dae.notion.site/41eb7c9864b08003b14eeac451917d43">そのほかの質問はサポートページへ</a></p>
+    </section>
+
+    <section class="cta">
+      <h2>手元の1着で、相場を調べてみる</h2>
+      <div class="stores">
+        <a class="store-btn" href="https://apps.apple.com/jp/app/id6837215973">App Store でダウンロード</a>
+        <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.billionmoney.furugichecker">Google Play で手に入れる</a>
       </div>
     </section>
   </main>
 
   <footer>
-    <nav>
-      <a href="https://gravel-allosaurus-dae.notion.site/41cb7c9864b080c4bd74e8b5e3fda0c8">利用規約</a>
+    <nav aria-label="規約・サポート">
+      <a href="guide/">古着の相場の調べ方</a>
       <a href="https://gravel-allosaurus-dae.notion.site/41cb7c9864b0801ebf5ac21d8f838efe">プライバシーポリシー</a>
+      <a href="https://gravel-allosaurus-dae.notion.site/41cb7c9864b080c4bd74e8b5e3fda0c8">利用規約</a>
       <a href="https://gravel-allosaurus-dae.notion.site/41eb7c9864b08003b14eeac451917d43">サポート</a>
     </nav>
+    <p>運営者：古着相場チェッカー運営事務局（北九州で古着屋「戸畑無人古着店」を運営しています）<br>お問い合わせ：<a href="mailto:tobata.furugi@gmail.com">tobata.furugi@gmail.com</a></p>
     <small>&copy; 古着相場チェッカー</small>
   </footer>
 </body>
