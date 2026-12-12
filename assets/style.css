@@ -171,3 +171,6 @@ footer p { margin: 12px 0; overflow-wrap: anywhere; }
   .wide .faq { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); column-gap: 40px; }
   .wide .faq h3, .wide .faq p { margin: 0; padding: 20px 4px; border-top: 1px solid var(--border); }
 }
+
+/* 機能カードのアイコン (看板と同じ紺の線画) */
+.card-icon { display: block; width: 34px; height: 34px; margin-bottom: 10px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
