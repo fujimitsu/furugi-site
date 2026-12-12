@@ -54,7 +54,7 @@
     })();
   </script>
   <link rel="icon" href="../assets/favicon.png">
-  <link rel="stylesheet" href="../assets/style.css?v=1f8c1b58">
+  <link rel="stylesheet" href="../assets/style.css?v=c32dabf4">
 </head>
 <body>
   <main>
@@ -63,8 +63,8 @@
       <h1 data-en="Vintage Price Checker">古着相場チェッカー</h1>
       <p class="lead" data-en="Choose the store for your phone.">お使いのスマホのストアを選んでください。</p>
       <div class="stores">
-        <a class="store-btn" href="https://apps.apple.com/jp/app/id6837215973" data-en="App Store (iPhone)" data-en-href="https://apps.apple.com/us/app/id6837215973">App Store（iPhone）</a>
-        <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.billionmoney.furugichecker&amp;hl=ja" data-en="Google Play (Android)" data-en-href="https://play.google.com/store/apps/details?id=com.billionmoney.furugichecker&amp;hl=en">Google Play（Android）</a>
+        <a class="store-badge" href="https://apps.apple.com/jp/app/id6837215973" data-en-href="https://apps.apple.com/us/app/id6837215973"><img src="../assets/badge-appstore-ja.svg" alt="App Store からダウンロード" width="163" height="60" data-en-src="../assets/badge-appstore-en.svg" data-en-alt="Download on the App Store"></a>
+        <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.billionmoney.furugichecker&amp;hl=ja" data-en-href="https://play.google.com/store/apps/details?id=com.billionmoney.furugichecker&amp;hl=en"><img src="../assets/badge-googleplay-ja.webp" alt="Google Play で手に入れよう" width="202" height="60" data-en-src="../assets/badge-googleplay-en.webp" data-en-alt="Get it on Google Play"></a>
       </div>
       <p class="note"><a href="../" data-en="About the app" data-en-href="../en/">アプリの紹介ページへ</a></p>
     </div>
@@ -80,6 +80,11 @@
       document.title = "Download Vintage Price Checker";
       document.querySelectorAll("[data-en]").forEach(function (el) {
         el.textContent = el.getAttribute("data-en");
+      });
+      document.querySelectorAll("[data-en-src]").forEach(function (el) {
+        el.src = el.getAttribute("data-en-src");
+        el.alt = el.getAttribute("data-en-alt");
+        el.removeAttribute("width"); // 英語のバッジは幅が違うので、高さに合わせる
       });
       document.querySelectorAll("[data-en-href]").forEach(function (el) {
         el.href = el.getAttribute("data-en-href");

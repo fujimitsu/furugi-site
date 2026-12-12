@@ -16,6 +16,7 @@
 - `.nojekyll`: GitHub Pages の Jekyll 変換を止めて、ファイルをそのまま配信させる
 - 紹介ページ・解説ページの Google Play リンクには `referrer=utm_...` を付けている (Play Console で流入元を見分けるため。`utm_campaign` は `top_ja` / `top_en` / `guide_ja`)
 - `assets/style.css` を変えたら、各ページの `style.css?v=` の値も変える (ブラウザに残った古い CSS で表示が崩れるのを防ぐため)
+- `assets/badge-*`: App Store / Google Play の公式バッジ (各社の配布元から取得。Google Play は周囲の余白だけ切り取り)。色や比率は変えない
 - `assets/shop-*.webp` は戸畑無人古着店の写真
 - 画像 (`assets/`) はアプリのリポジトリ (`furugi-checker/assets/`) から縮小して作成
 
