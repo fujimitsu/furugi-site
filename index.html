@@ -28,6 +28,17 @@
   <link rel="icon" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/style.css?v=7cfdabbb">
+  <!-- サイト名 (検索結果の上の名前)。Google はドメイン直下 (fujimitsu.github.io リポジトリの index.html) の分を使う。
+       トップページは meta refresh でここへ移動するため、念のため同じ内容をここにも置く -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "古着相場チェッカー",
+    "alternateName": ["Vintage Price Checker", "古着相場チェッカー公式サイト"],
+    "url": "https://fujimitsu.github.io/"
+  }
+  </script>
   <!-- aggregateRating は App Store (日本) の実数。ページ内の表示と合わせて scripts/update-rating.py が毎日更新する -->
   <script type="application/ld+json">
   {
