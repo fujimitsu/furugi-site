@@ -8,6 +8,21 @@
 | `/en/` (`en/index.html`) | 紹介ページの英語版。日本語版を直したら、こちらと `sitemap.xml` の `lastmod` も直す |
 | `/guide/` (`guide/index.html`) | 解説ページ「古着の相場の調べ方」 |
 | `/en/guide/` (`en/guide/index.html`) | 解説ページの英語版。米国の手数料・ドルの計算例に合わせて書いており、日本語版の直訳ではない |
+| `/guide/cost/` (`guide/cost/index.html`) | 解説ページ「古着の仕入れ原価計算」(まとめ買いの1着あたりの原価・利益率・仕入れ値の上限) |
+| `/en/guide/cost/` (`en/guide/cost/index.html`) | 仕入れ原価計算の英語版。ベール・ドル・eBay 手数料の計算例に合わせて書いている |
+| `/guide/mercari-fees/` (`guide/mercari-fees/index.html`) | 解説ページ「メルカリで古着を売ったときの手取り計算 (手数料・送料の早見表)」 |
+| `/guide/season/` (`guide/season/index.html`) | 解説ページ「古着が売れる時期」 |
+| `/guide/tag-era/` (`guide/tag-era/index.html`) | 解説ページ「古着のタグで年代を見分ける方法」 |
+| `/guide/sourcing/` (`guide/sourcing/index.html`) | 解説ページ「古着の仕入れ先の選び方」 |
+| `/guide/listing/` (`guide/listing/index.html`) | 解説ページ「古着が売れる出品の書き方」 |
+| `/guide/markdown/` (`guide/markdown/index.html`) | 解説ページ「古着が売れないときの値下げと見直し」 |
+| `/en/guide/ebay-fees/` (`en/guide/ebay-fees/index.html`) | 「メルカリで古着を売ったときの手取り計算」の英語版 |
+| `/en/guide/season/` (`en/guide/season/index.html`) | 「古着が売れる時期」の英語版 |
+| `/en/guide/tag-era/` (`en/guide/tag-era/index.html`) | 「古着のタグで年代を見分ける方法」の英語版 |
+| `/en/guide/sourcing/` (`en/guide/sourcing/index.html`) | 「古着の仕入れ先の選び方」の英語版 |
+| `/en/guide/listing/` (`en/guide/listing/index.html`) | 「古着が売れる出品の書き方」の英語版 |
+| `/en/guide/markdown/` (`en/guide/markdown/index.html`) | 「古着が売れないときの値下げと見直し」の英語版 |
+| (解説ページ共通) | 英語版は米国向け (ドル・eBay の手数料) に書いていて、直訳ではない。`/guide/mercari-fees/` の英語版は `/en/guide/ebay-fees/`。各ページの「ほかの解説」・トップのフッターに一覧がある。ページを増減したら、それらと `sitemap.xml` も直す |
 | `/sitemap.xml` | 検索エンジン用。`robots.txt` はドメイン直下でないと効かないため、別リポジトリ `fujimitsu.github.io` に置いている |
 | `/get/` (`get/index.html`) | QR コード用。iOS → App Store、Android → Google Play に自動で移動。PC では両方のボタンを表示 |
 
@@ -15,7 +30,7 @@
   - `qr-get.svg`: 印刷用 (ベクター)。`qr-get.png`: 2000px。`qr-get-icon.png`: 中央にアプリアイコン入り
 - ストアの評価 (星) は、GitHub Actions (`.github/workflows/update-rating.yml`) が1日1回 App Store から取得し、`index.html` と `en/index.html` の表示と JSON-LD を書き換えてコミットする。手で直さない。リポジトリに60日間動きがないと定期実行が止まるので、その場合は Actions の画面から再開する
 - `.nojekyll`: GitHub Pages の Jekyll 変換を止めて、ファイルをそのまま配信させる
-- 紹介ページ・解説ページの Google Play リンクには `referrer=utm_...` を付けている (Play Console で流入元を見分けるため。`utm_campaign` は `top_ja` / `top_en` / `guide_ja` / `guide_en`)
+- 紹介ページ・解説ページの Google Play リンクには `referrer=utm_...` を付けている (Play Console で流入元を見分けるため。`utm_campaign` は `top_ja` / `top_en` / `guide_ja` / `guide_en` / `cost_ja` / `cost_en` / ほかの解説ページは `<スラッグ>_ja` / `<スラッグ>_en` (例: `mercari_fees_ja`, `ebay_fees_en`))
 - `assets/style.css` を変えたら、各ページの `style.css?v=` の値も変える (ブラウザに残った古い CSS で表示が崩れるのを防ぐため)
 - `assets/badge-*`: App Store / Google Play の公式バッジ (各社の配布元から取得。Google Play は周囲の余白だけ切り取り)。色や比率は変えない
 - `assets/shop-*.webp` は戸畑無人古着店の写真
@@ -27,7 +42,7 @@
 - 紹介ページの英語版: https://fujimitsu.github.io/furugi-site/en/
 - QR コード: https://fujimitsu.github.io/furugi-site/get/?ref=poster
 - アプリの共有本文: https://fujimitsu.github.io/furugi-site/get/?ref=share
-- アクセス計測: GoatCounter (https://furugi-checker.goatcounter.com)。`/`・`/en/`・`/guide/`・`/en/guide/`・`/get/`
+- アクセス計測: GoatCounter (https://furugi-checker.goatcounter.com)。`/`・`/en/`・`/guide/`・`/en/guide/`・`/guide/` と `/en/guide/` の下の全解説ページ・`/get/`
   - 流入元は URL に `?ref=掲載先の名前` (半角英数字・`-`・`_`、32文字まで) を付けると参照元に出る。例: `https://fujimitsu.github.io/furugi-site/?ref=blog-a`
   - ストアのボタンのクリックは `store-appstore-top-ja-hero` のような名前のイベントで出る (ストア・ページ・位置)
   - 自分のアクセスを除くには、そのブラウザで `https://fujimitsu.github.io/furugi-site/#toggle-goatcounter` を一度開く (もう一度開くと戻る)

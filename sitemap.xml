@@ -2,30 +2,128 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://fujimitsu.github.io/furugi-site/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://fujimitsu.github.io/furugi-site/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fujimitsu.github.io/furugi-site/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fujimitsu.github.io/furugi-site/en/"/>
   </url>
   <url>
     <loc>https://fujimitsu.github.io/furugi-site/en/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://fujimitsu.github.io/furugi-site/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fujimitsu.github.io/furugi-site/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fujimitsu.github.io/furugi-site/en/"/>
   </url>
   <url>
     <loc>https://fujimitsu.github.io/furugi-site/guide/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://fujimitsu.github.io/furugi-site/guide/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fujimitsu.github.io/furugi-site/en/guide/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fujimitsu.github.io/furugi-site/en/guide/"/>
   </url>
   <url>
     <loc>https://fujimitsu.github.io/furugi-site/en/guide/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://fujimitsu.github.io/furugi-site/guide/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fujimitsu.github.io/furugi-site/en/guide/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fujimitsu.github.io/furugi-site/en/guide/"/>
+  </url>
+  <url>
+    <loc>https://fujimitsu.github.io/furugi-site/guide/cost/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fujimitsu.github.io/furugi-site/guide/cost/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fujimitsu.github.io/furugi-site/en/guide/cost/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fujimitsu.github.io/furugi-site/en/guide/cost/"/>
+  </url>
+  <url>
+    <loc>https://fujimitsu.github.io/furugi-site/en/guide/cost/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fujimitsu.github.io/furugi-site/guide/cost/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fujimitsu.github.io/furugi-site/en/guide/cost/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fujimitsu.github.io/furugi-site/en/guide/cost/"/>
+  </url>
+  <url>
+    <loc>https://fujimitsu.github.io/furugi-site/guide/mercari-fees/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fujimitsu.github.io/furugi-site/guide/mercari-fees/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fujimitsu.github.io/furugi-site/en/guide/ebay-fees/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fujimitsu.github.io/furugi-site/en/guide/ebay-fees/"/>
+  </url>
+  <url>
+    <loc>https://fujimitsu.github.io/furugi-site/en/guide/ebay-fees/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fujimitsu.github.io/furugi-site/guide/mercari-fees/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fujimitsu.github.io/furugi-site/en/guide/ebay-fees/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fujimitsu.github.io/furugi-site/en/guide/ebay-fees/"/>
+  </url>
+  <url>
+    <loc>https://fujimitsu.github.io/furugi-site/guide/season/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fujimitsu.github.io/furugi-site/guide/season/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fujimitsu.github.io/furugi-site/en/guide/season/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fujimitsu.github.io/furugi-site/en/guide/season/"/>
+  </url>
+  <url>
+    <loc>https://fujimitsu.github.io/furugi-site/en/guide/season/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fujimitsu.github.io/furugi-site/guide/season/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fujimitsu.github.io/furugi-site/en/guide/season/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fujimitsu.github.io/furugi-site/en/guide/season/"/>
+  </url>
+  <url>
+    <loc>https://fujimitsu.github.io/furugi-site/guide/tag-era/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fujimitsu.github.io/furugi-site/guide/tag-era/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fujimitsu.github.io/furugi-site/en/guide/tag-era/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fujimitsu.github.io/furugi-site/en/guide/tag-era/"/>
+  </url>
+  <url>
+    <loc>https://fujimitsu.github.io/furugi-site/en/guide/tag-era/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fujimitsu.github.io/furugi-site/guide/tag-era/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fujimitsu.github.io/furugi-site/en/guide/tag-era/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fujimitsu.github.io/furugi-site/en/guide/tag-era/"/>
+  </url>
+  <url>
+    <loc>https://fujimitsu.github.io/furugi-site/guide/sourcing/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fujimitsu.github.io/furugi-site/guide/sourcing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fujimitsu.github.io/furugi-site/en/guide/sourcing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fujimitsu.github.io/furugi-site/en/guide/sourcing/"/>
+  </url>
+  <url>
+    <loc>https://fujimitsu.github.io/furugi-site/en/guide/sourcing/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fujimitsu.github.io/furugi-site/guide/sourcing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fujimitsu.github.io/furugi-site/en/guide/sourcing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fujimitsu.github.io/furugi-site/en/guide/sourcing/"/>
+  </url>
+  <url>
+    <loc>https://fujimitsu.github.io/furugi-site/guide/listing/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fujimitsu.github.io/furugi-site/guide/listing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fujimitsu.github.io/furugi-site/en/guide/listing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fujimitsu.github.io/furugi-site/en/guide/listing/"/>
+  </url>
+  <url>
+    <loc>https://fujimitsu.github.io/furugi-site/en/guide/listing/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fujimitsu.github.io/furugi-site/guide/listing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fujimitsu.github.io/furugi-site/en/guide/listing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fujimitsu.github.io/furugi-site/en/guide/listing/"/>
+  </url>
+  <url>
+    <loc>https://fujimitsu.github.io/furugi-site/guide/markdown/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fujimitsu.github.io/furugi-site/guide/markdown/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fujimitsu.github.io/furugi-site/en/guide/markdown/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fujimitsu.github.io/furugi-site/en/guide/markdown/"/>
+  </url>
+  <url>
+    <loc>https://fujimitsu.github.io/furugi-site/en/guide/markdown/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fujimitsu.github.io/furugi-site/guide/markdown/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fujimitsu.github.io/furugi-site/en/guide/markdown/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fujimitsu.github.io/furugi-site/en/guide/markdown/"/>
   </url>
 </urlset>
