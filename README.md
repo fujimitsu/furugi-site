@@ -22,7 +22,7 @@
 | `/en/guide/sourcing/` (`en/guide/sourcing/index.html`) | 「古着の仕入れ先の選び方」の英語版 |
 | `/en/guide/listing/` (`en/guide/listing/index.html`) | 「古着が売れる出品の書き方」の英語版 |
 | `/en/guide/markdown/` (`en/guide/markdown/index.html`) | 「古着が売れないときの値下げと見直し」の英語版 |
-| (解説ページ共通) | 英語版は米国向け (ドル・eBay の手数料) に書いていて、直訳ではない。`/guide/mercari-fees/` の英語版は `/en/guide/ebay-fees/`。各ページの「ほかの解説」・トップのフッターに一覧がある。ページを増減したら、それらと `sitemap.xml` も直す |
+| (解説ページ共通) | 英語版は米国向け (ドル・eBay の手数料) に書いていて、直訳ではない。`/guide/mercari-fees/` の英語版は `/en/guide/ebay-fees/`。各ページの「ほかの解説」、トップの本文 (「古着の売り買いの解説」) とフッターに一覧がある。ページを増減したら、それらと `sitemap.xml` も直す |
 | `/sitemap.xml` | 検索エンジン用。`robots.txt` はドメイン直下でないと効かないため、別リポジトリ `fujimitsu.github.io` に置いている |
 | `/get/` (`get/index.html`) | QR コード用。iOS → App Store、Android → Google Play に自動で移動。PC では両方のボタンを表示 |
 
