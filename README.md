@@ -8,6 +8,7 @@
 | `/en/` (`en/index.html`) | 紹介ページの英語版。日本語版を直したら、こちらと `sitemap.xml` の `lastmod` も直す |
 | `/guide/` (`guide/index.html`) | 解説ページ「古着の相場の調べ方」 |
 | `/en/guide/` (`en/guide/index.html`) | 解説ページの英語版。米国の手数料・ドルの計算例に合わせて書いており、日本語版の直訳ではない |
+| `/guide/sell-clothes/` (`guide/sell-clothes/index.html`) | 解説ページ「着なくなった服はいくらで売れる？」。家にある服を売りたい個人向け (仕入れの話は書かない)。日本語のみで、英語版はない |
 | `/guide/cost/` (`guide/cost/index.html`) | 解説ページ「古着の仕入れ原価計算」(まとめ買いの1着あたりの原価・利益率・仕入れ値の上限) |
 | `/en/guide/cost/` (`en/guide/cost/index.html`) | 仕入れ原価計算の英語版。ベール・ドル・eBay 手数料の計算例に合わせて書いている |
 | `/guide/mercari-fees/` (`guide/mercari-fees/index.html`) | 解説ページ「メルカリで古着を売ったときの手取り計算 (手数料・送料の早見表)」 |

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://fujimitsu.github.io/furugi-site/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://fujimitsu.github.io/furugi-site/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fujimitsu.github.io/furugi-site/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fujimitsu.github.io/furugi-site/en/"/>
@@ -125,5 +125,9 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://fujimitsu.github.io/furugi-site/guide/markdown/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fujimitsu.github.io/furugi-site/en/guide/markdown/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fujimitsu.github.io/furugi-site/en/guide/markdown/"/>
+  </url>
+  <url>
+    <loc>https://fujimitsu.github.io/furugi-site/guide/sell-clothes/</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
 </urlset>

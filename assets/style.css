@@ -179,5 +179,5 @@ footer p { margin: 12px 0; overflow-wrap: anywhere; }
   /* スマホでは見出しの横に置く (見出しが2行でも1行目の高さにそろえる) */
   .cards article { display: grid; grid-template-columns: 26px minmax(0, 1fr); column-gap: 10px; align-content: start; }
   .card-icon { width: 26px; height: 26px; margin: -1px 0 0; }
-  .cards p { grid-column: 1 / -1; }
+  .cards p, .cards h3:first-child { grid-column: 1 / -1; } /* アイコンのないカードの見出しは全幅にする */
 }
