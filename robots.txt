@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tobata-furugi.com/sitemap.xml
+Sitemap: https://app.tobata-furugi.com/sitemap.xml

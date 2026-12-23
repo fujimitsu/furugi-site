@@ -1,6 +1,6 @@
 # furugi-site
 
-古着相場チェッカーの公開サイト (GitHub Pages)。独自ドメイン `tobata-furugi.com` で公開している (`CNAME` は GitHub が管理するので消さない)。旧 URL `https://fujimitsu.github.io/furugi-site/...` は GitHub が同じパスの新しいドメインへ転送する (このリポジトリを消す・名前を変えると転送が切れる)。
+古着相場チェッカーの公開サイト (GitHub Pages)。独自ドメイン `app.tobata-furugi.com` で公開している (`CNAME` は GitHub が管理するので消さない)。`tobata-furugi.com` (サブドメインなし) は店のサイト (別リポジトリ `tobata-furugi`)。旧 URL `https://fujimitsu.github.io/furugi-site/...` は GitHub が同じパスの新しいドメインへ転送する (このリポジトリを消す・名前を変えると転送が切れる)。
 
 | パス | 用途 |
 | --- | --- |
@@ -41,13 +41,13 @@
 
 ## URL
 
-- 紹介ページ (マーケティング URL / Google Play のウェブサイト): https://tobata-furugi.com/
-- 紹介ページの英語版: https://tobata-furugi.com/en/
-- QR コード: https://fujimitsu.github.io/furugi-site/get/?ref=poster (印刷済みの分。転送で `https://tobata-furugi.com/get/?ref=poster` に届く。`scripts/generate-qr.py` と `qr/` はまだ旧 URL)
-- アプリの共有本文: https://tobata-furugi.com/get/?ref=share (1.1.4 以前のアプリは旧 URL。転送で届く)
+- 紹介ページ (マーケティング URL / Google Play のウェブサイト): https://app.tobata-furugi.com/
+- 紹介ページの英語版: https://app.tobata-furugi.com/en/
+- QR コード: https://fujimitsu.github.io/furugi-site/get/?ref=poster (印刷済みの分。転送で `https://app.tobata-furugi.com/get/?ref=poster` に届く。`scripts/generate-qr.py` と `qr/` はまだ旧 URL)
+- アプリの共有本文: https://app.tobata-furugi.com/get/?ref=share (1.1.4 以前のアプリは旧 URL。転送で届く)
 - アクセス計測: GoatCounter (https://furugi-checker.goatcounter.com)。`/`・`/en/`・`/guide/`・`/en/guide/`・`/guide/` と `/en/guide/` の下の全解説ページ・`/get/`
-  - 流入元は URL に `?ref=掲載先の名前` (半角英数字・`-`・`_`、32文字まで) を付けると参照元に出る。例: `https://tobata-furugi.com/?ref=blog-a`
+  - 流入元は URL に `?ref=掲載先の名前` (半角英数字・`-`・`_`、32文字まで) を付けると参照元に出る。例: `https://app.tobata-furugi.com/?ref=blog-a`
   - ストアのボタンのクリックは `store-appstore-top-ja-hero` のような名前のイベントで出る (ストア・ページ・位置)
-  - 自分のアクセスを除くには、そのブラウザで `https://tobata-furugi.com/#toggle-goatcounter` を一度開く (もう一度開くと戻る。設定はドメインごとなので、旧 URL で設定していても新しいドメインで開き直す)
+  - 自分のアクセスを除くには、そのブラウザで `https://app.tobata-furugi.com/#toggle-goatcounter` を一度開く (もう一度開くと戻る。設定はドメインごとなので、旧 URL で設定していても新しいドメインで開き直す)
   - ドメイン変更 (2026-12-23) でパスが `/furugi-site/...` から `/...` に変わったため、それ以前の集計は旧パスで残っている
-- AdMob の `app-ads.txt` はこのリポジトリの直下 (`https://tobata-furugi.com/app-ads.txt`)。App Store のマーケティング URL を変えて AdMob で確認済みになるまでは、別リポジトリ `fujimitsu.github.io` の分も消さない
+- AdMob の `app-ads.txt` はこのリポジトリの直下 (`https://app.tobata-furugi.com/app-ads.txt`) と、店のサイトの直下 (`https://tobata-furugi.com/app-ads.txt`) の両方に置いている (AdMob がサブドメインと親のドメインのどちらを見るか分からないため。中身を変えるときは両方直す)。App Store のマーケティング URL を変えて AdMob で確認済みになるまでは、別リポジトリ `fujimitsu.github.io` の分も消さない
