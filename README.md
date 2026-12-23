@@ -1,6 +1,6 @@
 # furugi-site
 
-古着相場チェッカーの公開サイト (GitHub Pages)。
+古着相場チェッカーの公開サイト (GitHub Pages)。独自ドメイン `tobata-furugi.com` で公開している (`CNAME` は GitHub が管理するので消さない)。旧 URL `https://fujimitsu.github.io/furugi-site/...` は GitHub が同じパスの新しいドメインへ転送する (このリポジトリを消す・名前を変えると転送が切れる)。
 
 | パス | 用途 |
 | --- | --- |
@@ -24,7 +24,9 @@
 | `/en/guide/listing/` (`en/guide/listing/index.html`) | 「古着が売れる出品の書き方」の英語版 |
 | `/en/guide/markdown/` (`en/guide/markdown/index.html`) | 「古着が売れないときの値下げと見直し」の英語版 |
 | (解説ページ共通) | 英語版は米国向け (ドル・eBay の手数料) に書いていて、直訳ではない。`/guide/mercari-fees/` の英語版は `/en/guide/ebay-fees/`。各ページの「ほかの解説」、トップの本文 (「古着の売り買いの解説」) とフッターに一覧がある。ページを増減したら、それらと `sitemap.xml` も直す |
-| `/sitemap.xml` | 検索エンジン用。`robots.txt` はドメイン直下でないと効かないため、別リポジトリ `fujimitsu.github.io` に置いている |
+| `/sitemap.xml` | 検索エンジン用 |
+| `/robots.txt` | 検索エンジン用。`sitemap.xml` の場所を伝える (ドメイン直下でないと効かない) |
+| `/app-ads.txt` | AdMob 用 (ドメイン直下に必要)。ストアに登録したウェブサイトのドメインで確認される |
 | `/get/` (`get/index.html`) | QR コード用。iOS → App Store、Android → Google Play に自動で移動。PC では両方のボタンを表示 |
 
 - `qr/`: ポスター用の QR コード (`/get/` を指す)。`python3 scripts/generate-qr.py` で再生成 (`python3 -m pip install --user "qrcode[pil]"` が必要)
@@ -39,12 +41,13 @@
 
 ## URL
 
-- 紹介ページ (マーケティング URL / Google Play のウェブサイト): https://fujimitsu.github.io/furugi-site/
-- 紹介ページの英語版: https://fujimitsu.github.io/furugi-site/en/
-- QR コード: https://fujimitsu.github.io/furugi-site/get/?ref=poster
-- アプリの共有本文: https://fujimitsu.github.io/furugi-site/get/?ref=share
+- 紹介ページ (マーケティング URL / Google Play のウェブサイト): https://tobata-furugi.com/
+- 紹介ページの英語版: https://tobata-furugi.com/en/
+- QR コード: https://fujimitsu.github.io/furugi-site/get/?ref=poster (印刷済みの分。転送で `https://tobata-furugi.com/get/?ref=poster` に届く。`scripts/generate-qr.py` と `qr/` はまだ旧 URL)
+- アプリの共有本文: https://tobata-furugi.com/get/?ref=share (1.1.4 以前のアプリは旧 URL。転送で届く)
 - アクセス計測: GoatCounter (https://furugi-checker.goatcounter.com)。`/`・`/en/`・`/guide/`・`/en/guide/`・`/guide/` と `/en/guide/` の下の全解説ページ・`/get/`
-  - 流入元は URL に `?ref=掲載先の名前` (半角英数字・`-`・`_`、32文字まで) を付けると参照元に出る。例: `https://fujimitsu.github.io/furugi-site/?ref=blog-a`
+  - 流入元は URL に `?ref=掲載先の名前` (半角英数字・`-`・`_`、32文字まで) を付けると参照元に出る。例: `https://tobata-furugi.com/?ref=blog-a`
   - ストアのボタンのクリックは `store-appstore-top-ja-hero` のような名前のイベントで出る (ストア・ページ・位置)
-  - 自分のアクセスを除くには、そのブラウザで `https://fujimitsu.github.io/furugi-site/#toggle-goatcounter` を一度開く (もう一度開くと戻る)
-- AdMob の `app-ads.txt` はドメイン直下に必要なので、別リポジトリ `fujimitsu.github.io` に置いている
+  - 自分のアクセスを除くには、そのブラウザで `https://tobata-furugi.com/#toggle-goatcounter` を一度開く (もう一度開くと戻る。設定はドメインごとなので、旧 URL で設定していても新しいドメインで開き直す)
+  - ドメイン変更 (2026-12-23) でパスが `/furugi-site/...` から `/...` に変わったため、それ以前の集計は旧パスで残っている
+- AdMob の `app-ads.txt` はこのリポジトリの直下 (`https://tobata-furugi.com/app-ads.txt`)。App Store のマーケティング URL を変えて AdMob で確認済みになるまでは、別リポジトリ `fujimitsu.github.io` の分も消さない

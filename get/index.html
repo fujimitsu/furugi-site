@@ -8,10 +8,10 @@
   <meta name="description" content="写真を撮るだけで、古着のフリマ相場がわかるアプリ。iPhone・Android 対応。">
   <!-- SNS のリンクカード用 (シェア本文の URL がこのページ)。画像・URL は絶対 URL が必要 -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://fujimitsu.github.io/furugi-site/get/">
+  <meta property="og:url" content="https://tobata-furugi.com/get/">
   <meta property="og:title" content="古着相場チェッカー">
   <meta property="og:description" content="写真を撮るだけで、古着のフリマ相場がわかるアプリ。iPhone・Android 対応。">
-  <meta property="og:image" content="https://fujimitsu.github.io/furugi-site/assets/ogp.jpg">
+  <meta property="og:image" content="https://tobata-furugi.com/assets/ogp.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <script>
     // QR コード・シェア本文用: 端末の OS を見て各ストアへ移動する。PC などはこのページのボタンを表示する。
@@ -33,11 +33,11 @@
       var isAndroid = /Android/i.test(ua);
       // アクセス計測 (GoatCounter)。スマホはすぐストアへ移動するため、通常の count.js (async) では
       // 送信が間に合わない。移動の前に sendBeacon で送る (ページを離れても送信される)。
-      // ローカルで開いたときは数えない。
+      // ローカルで開いたときは数えない (本番のドメインのときだけ送る。旧 URL は GitHub がこのドメインへ転送する)。
       // 流入元は URL の ?ref= で区別する (share: アプリの共有、poster: ポスターの QR コード)。
       // QR コードやアプリ内ブラウザからはブラウザの参照元が空になりやすいため、ref があればそれを参照元として送る。
       // ref がなければブラウザの参照元 (空なら GoatCounter では直接アクセス扱い)
-      if (location.hostname === "fujimitsu.github.io") {
+      if (location.hostname === "tobata-furugi.com") {
         var ref = (location.search.match(/[?&]ref=([\w-]{1,32})(?:&|$)/) || [])[1];
         var count = "https://furugi-checker.goatcounter.com/count" +
           "?p=" + encodeURIComponent(location.pathname) +
