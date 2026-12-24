@@ -17,6 +17,7 @@
 | `/guide/sourcing/` (`guide/sourcing/index.html`) | 解説ページ「古着の仕入れ先の選び方」 |
 | `/guide/listing/` (`guide/listing/index.html`) | 解説ページ「古着が売れる出品の書き方」 |
 | `/guide/markdown/` (`guide/markdown/index.html`) | 解説ページ「古着が売れないときの値下げと見直し」 |
+| `/guide/rn-number/` (`guide/rn-number/index.html`) | 解説ページ「RN番号とは？古着のタグから会社を調べる方法」(FTC のデータベースでの調べ方・年代の目安)。日本語のみで、英語版はない |
 | `/en/guide/ebay-fees/` (`en/guide/ebay-fees/index.html`) | 「メルカリで古着を売ったときの手取り計算」の英語版 |
 | `/en/guide/season/` (`en/guide/season/index.html`) | 「古着が売れる時期」の英語版 |
 | `/en/guide/tag-era/` (`en/guide/tag-era/index.html`) | 「古着のタグで年代を見分ける方法」の英語版 |
