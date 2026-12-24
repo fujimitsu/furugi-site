@@ -27,7 +27,7 @@
   <meta name="apple-itunes-app" content="app-id=6837215973">
   <link rel="icon" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="assets/style.css?v=6f6bf393">
+  <link rel="stylesheet" href="assets/style.css?v=86458784">
   <!-- サイト名 (検索結果の上の名前)。Google はドメイン直下のページの分を使う。
        独自ドメイン app.tobata-furugi.com では、このページがドメイン直下になる -->
   <script type="application/ld+json">
@@ -169,6 +169,27 @@
     </section>
 
     <section>
+      <h2>動画で見る</h2>
+      <div class="videos">
+        <figure>
+          <button type="button" class="video" data-video="02y9t4_NIBw" data-goatcounter-click="video-own-shop-top-ja" data-goatcounter-title="動画: 自分の店で使った様子 (top-ja)" aria-label="動画を再生: 自分の店で、3,000円の古着の相場をチェック">
+            <img src="https://i.ytimg.com/vi/02y9t4_NIBw/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+            <span class="play" aria-hidden="true"></span>
+          </button>
+          <figcaption><strong>自分の店で使ってみた</strong>3,000円の古着の相場をチェック</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="video" data-video="4aIav6oCyWY" data-goatcounter-click="video-other-shop-top-ja" data-goatcounter-title="動画: ほかの古着屋で使った様子 (top-ja)" aria-label="動画を再生: ほかの古着屋で、2,000円のジャケットの相場をチェック">
+            <img src="https://i.ytimg.com/vi/4aIav6oCyWY/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+            <span class="play" aria-hidden="true"></span>
+          </button>
+          <figcaption><strong>ほかの古着屋で使ってみた</strong>2,000円のジャケットの相場をチェック</figcaption>
+        </figure>
+      </div>
+      <p class="note center">YouTube の動画です。再生ボタンを押すまで、YouTube には接続しません。</p>
+    </section>
+
+    <section>
       <h2>料金</h2>
       <ul class="features">
         <li><strong>はじめの10回は無料</strong><span>ダウンロードも無料。1台につき1回、10回分が付きます</span></li>
@@ -268,6 +289,19 @@
     <p>アクセス解析に <a href="https://www.goatcounter.com/">GoatCounter</a> を使用しています（Cookieは使いません）</p>
     <small>&copy; 古着相場チェッカー</small>
   </footer>
+  <!-- 動画: 押されるまでサムネイルだけを表示し、押されたら YouTube (Cookie なしのドメイン) を読み込む -->
+  <script>
+    document.querySelectorAll(".video").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var f = document.createElement("iframe");
+        f.src = "https://www.youtube-nocookie.com/embed/" + btn.dataset.video + "?autoplay=1&playsinline=1&rel=0";
+        f.title = btn.getAttribute("aria-label").replace("動画を再生: ", "");
+        f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+        f.allowFullscreen = true;
+        btn.replaceWith(f);
+      });
+    });
+  </script>
   <!-- アクセス計測 (GoatCounter)。流入元は URL の ?ref= で区別する (get/ と同じ)。ストアのボタンのクリックにも同じ値を付ける -->
   <script>
     (function () {

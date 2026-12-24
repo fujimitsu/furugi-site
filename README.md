@@ -37,6 +37,7 @@
 - `assets/style.css` を変えたら、各ページの `style.css?v=` の値も変える (ブラウザに残った古い CSS で表示が崩れるのを防ぐため)
 - `assets/badge-*`: App Store / Google Play の公式バッジ (各社の配布元から取得。Google Play は周囲の余白だけ切り取り)。色や比率は変えない
 - `assets/shop-*.webp` は戸畑無人古着店の写真
+- トップ (日本語版のみ) の「動画で見る」は YouTube ショート。押されるまでサムネイル (`i.ytimg.com/vi/<ID>/hqdefault.jpg`) だけを表示し、押されたら `youtube-nocookie.com` を読み込む。動画を差し替えるときは `data-video` とサムネイルの ID を両方直す。再生のクリックは GoatCounter で `video-own-shop-top-ja` / `video-other-shop-top-ja` として出る
 - 画像 (`assets/`) はアプリのリポジトリ (`furugi-checker/assets/`) から縮小して作成
 
 ## URL
